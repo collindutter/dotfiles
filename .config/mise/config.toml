@@ -6,6 +6,7 @@ neovim = "latest"
 rust = "latest"
 
 "npm:@earendil-works/pi-coding-agent" = "latest"
+"github:alibaba/open-code-review" = { version = "latest", bin = "ocr" }
 
 [settings]
 idiomatic_version_file_enable_tools = ["python", "node"]
