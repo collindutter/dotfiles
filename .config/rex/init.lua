@@ -70,9 +70,6 @@ rex.action({
 	end,
 })
 
-require("worktrees")
-require("projects")
-
 bind("ctrl+a", "pane.send_key", { key = "ctrl+a" })
 bind("c", "client.tab.new")
 -- Rex spells shifted characters using their unshifted keys, so each shifted
@@ -83,7 +80,6 @@ bind("r", "client.config.reload")
 bind("m", "pane.zoom")
 bind("g", "popup", { command = { "lazygit" } })
 bind("u", "urls")
-bind("w", "project")
 bind("shift+a", "popup", { command = { "aven", "-A" } }) -- A
 
 bind("n", "client.tab.next")
@@ -93,14 +89,12 @@ bind("shift+]", "pane_swap", { direction = "next" }) -- }
 bind(",", "client.tab.rename")
 bind("shift+4", "session.rename") -- $
 bind("x", "pane.close")
-bind("shift+7", "close_window") -- &, offers to remove a worktree
+bind("shift+7", "client.tab.close") -- &
 bind("o", "pane.focus_next")
 for i = 1, 9 do
 	bind(tostring(i), "client.tab.goto", { index = i })
 end
 
-bind("s", "session_pick")
-bind("shift+o", "session_pick") -- O
 bind("/", "client.find.open")
 bind("[", "pane.copy_mode.enter")
 
