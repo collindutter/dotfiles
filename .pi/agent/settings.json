@@ -2,19 +2,17 @@
   "$schema": "https://pi.dev/schemas/settings.schema.json",
   "lastChangelogVersion": "1.7.0",
   "defaultProjectTrust": "always",
-  "defaultProvider": "anthropic",
-  "defaultModel": "claude-opus-5-5",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-6.2-astra",
   "defaultThinkingLevel": "medium",
   "enableSkillCommands": true,
   "packages": [
     "npm:@juicesharp/rpiv-ask-user-question",
     {
       "source": "git:github.com/nicobailon/pi-subagents@main",
-      "prompts": [
-        "!prompts/review-loop.md"
-      ]
-    },
-    "../../Projects/griptape/griptape-nodes-devbox"
+      "prompts": [],
+      "skills": []
+    }
   ],
   "subagents": {
     "agentOverrides": {
@@ -53,9 +51,9 @@
     "baseDelayMs": 2000
   },
   "enabledModels": [
-    "openai/gpt-6-astra",
-    "openai/gpt-6-sol",
-    "anthropic/claude-opus-5-5"
+    "openai-codex/gpt-6.2-astra",
+    "openai-codex/gpt-6-astra",
+    "openai-codex/gpt-6-sol"
   ],
   "defaultTools": [
     "+codemode"
