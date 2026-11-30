@@ -10,6 +10,11 @@
 !/.gitignore
 !/.install.sh
 !/README.md
+!/Library/
+/Library/*
+!/Library/LaunchAgents/
+/Library/LaunchAgents/*
+!/Library/LaunchAgents/local.paper-edge.plist
 
 # Never track the git database, at any depth.
 .dotfiles
@@ -37,6 +42,7 @@
 !/.config/rex/
 !/.config/starship/
 !/.config/tmux/
+!/.config/wallpapers/
 !/.config/workmux/
 !/.config/worktrunk/
 
@@ -50,6 +56,9 @@
 !/.config/fish/conf.d/fzf-theme.fish
 !/.config/fish/conf.d/mise-activate.fish
 /.config/fish/functions/*fzf*
+/.config/fish/functions/fisher.fish
+/.config/fish/themes/catppuccin-*.theme
+/.config/fish/themes/static/
 /.config/fish/fish_variables
 /.config/ghostty/*.bak
 /.config/homebrew/trust.json

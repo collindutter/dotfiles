@@ -13,7 +13,6 @@ tap "raine/workmux", trusted: true
 tap "raine/claude-history", trusted: true
 tap "raine/git-surgeon", trusted: true
 tap "raine/aven", trusted: true
-tap "collindutter/local", trusted: true # patched formulae, not on GitHub
 
 brew "bat"
 brew "eza"
@@ -24,7 +23,7 @@ brew "lazygit"
 brew "lazydocker"
 brew "git"
 brew "starship"
-brew "collindutter/local/tmux" # tree mode use-after-free fix, tmux/tmux#5728
+brew "tmux"
 brew "zoxide"
 brew "ripgrep"
 brew "luarocks"
@@ -47,7 +46,6 @@ brew "awscli"
 brew "stow"
 brew "rustup"
 brew "cmake"
-brew "luarocks"
 brew "pipx"
 brew "pnpm"
 brew "mkcert"
@@ -98,7 +96,6 @@ cask "keymapp"
 cask "docker-desktop"
 cask "google-chrome"
 cask "gcloud-cli"
-cask "azure-cli"
 cask "pycharm"
 cask "ollama-app"
 cask "claude-code@latest"
