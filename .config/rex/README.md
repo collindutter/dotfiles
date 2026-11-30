@@ -21,7 +21,7 @@ All keys below follow `Ctrl+a`:
 | `[` | Copy mode |
 | `u` | URLs in the pane, in a floating layer |
 | `g` | Lazygit in a 90% floating layer; quit Lazygit to close |
-| `w` | Worktree picker: switch to a worktree or branch, or create one |
+| `w` | Project, then worktree: open a repository's session, then switch to or create a worktree in it |
 | `A` | Aven tasks across all projects in a 90% floating layer |
 
 `themes/` holds the official Catppuccin Ghostty themes. Rex follows the system
@@ -41,6 +41,11 @@ scrollback limit (about 64 MiB).
 [workmux](https://workmux.dev/guide/rex/) gives each worktree its own window in
 the current session, with the Neovim and Pi layout from
 `~/.config/workmux/config.yaml`. `workmux add`, `open` and `remove` work from
-any Rex terminal. The `w` and `&` bindings in `worktrees.lua` run workmux and
+any Rex terminal. The `w` and `&` bindings run workmux and
 show the window themselves, so they don't need Remote Control. Switching
 windows from the CLI does.
+
+`w` in `projects.lua` lists the focused terminal's repository, then the git
+repositories zoxide knows, most frecent first. Each project has one session,
+found by its folder name and created at the repository when missing. Its
+worktrees then open as windows in that session.

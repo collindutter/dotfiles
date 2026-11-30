@@ -71,6 +71,7 @@ rex.action({
 })
 
 require("worktrees")
+require("projects")
 
 bind("ctrl+a", "pane.send_key", { key = "ctrl+a" })
 bind("c", "client.tab.new")
@@ -82,7 +83,7 @@ bind("r", "client.config.reload")
 bind("m", "pane.zoom")
 bind("g", "popup", { command = { "lazygit" } })
 bind("u", "urls")
-bind("w", "worktree")
+bind("w", "project")
 bind("shift+a", "popup", { command = { "aven", "-A" } }) -- A
 
 bind("n", "client.tab.next")
