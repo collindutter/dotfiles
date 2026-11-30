@@ -1,5 +1,9 @@
 git:
   diffRenderers:
     - colorArg: always
-      command: /Users/collindutter/.local/bin/delta-themed --paging=never
+      command: >-
+        delta --no-gitconfig --paging=never --syntax-theme=ansi
+        --minus-style=red --plus-style=green
+        --minus-emph-style='bold underline red' --plus-emph-style='bold underline green'
+        --keep-plus-minus-markers
   overrideGpg: true
