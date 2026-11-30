@@ -18,6 +18,16 @@ chsh -s /usr/local/bin/fish
 
 echo "Changing macOS defaults..."
 defaults write com.apple.dock autohide -bool true
+defaults write com.apple.dock show-recents -bool false
+defaults write com.apple.dock tilesize -float 76
+defaults write com.apple.screencapture target -string clipboard
+defaults write com.apple.screencapture target-screenshot -string clipboard
+defaults write com.apple.screencapture target-screenrecording -string file
+defaults write com.apple.finder ShowStatusBar -bool true
+defaults write com.apple.WindowManager HideDesktop -bool true
+defaults write com.apple.WindowManager EnableTiledWindowMargins -bool false
+defaults write NSGlobalDomain com.apple.mouse.linear -bool true
+defaults write NSGlobalDomain AppleInterfaceStyleSwitchesAutomatically -bool true
 defaults write com.apple.spaces spans-displays -bool false
 
 defaults write NSGlobalDomain AppleShowAllExtensions -bool true
