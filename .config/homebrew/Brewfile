@@ -14,6 +14,7 @@ tap "raine/claude-history", trusted: true
 tap "raine/git-surgeon", trusted: true
 tap "raine/aven", trusted: true
 tap "collindutter/local", trusted: true # patched formulae, not on GitHub
+tap "gammons/tap", trusted: true
 
 brew "bat"
 brew "eza"
@@ -114,3 +115,4 @@ cask "handy"
 cask "libreoffice"
 cask "cap"
 cask "codex-app"
+cask "gammons/tap/slk"
