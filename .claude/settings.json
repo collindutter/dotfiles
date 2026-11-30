@@ -1,11 +1,4 @@
 {
-  "awsAuthRefresh": "aws sso login --profile Griptape",
-  "env": {
-    "AWS_PROFILE": "Griptape",
-    "CLAUDE_CODE_USE_MANTLE": "1",
-    "CLAUDE_CODE_USE_BEDROCK": "1",
-    "AWS_REGION": "us-east-1"
-  },
   "attribution": {
     "pr": ""
   },
@@ -69,17 +62,6 @@
         ]
       }
     ]
-  },
-  "enabledPlugins": {
-    "nodes-devbox@griptape-nodes-devbox": true
-  },
-  "extraKnownMarketplaces": {
-    "griptape-nodes-devbox": {
-      "source": {
-        "source": "github",
-        "repo": "griptape-ai/griptape-nodes-devbox"
-      }
-    }
   },
   "alwaysThinkingEnabled": true,
   "effortLevel": "medium",

@@ -2,7 +2,7 @@
 # Print every aven task with url metadata, including done and canceled ones.
 # Output: TSV of ref, status, labels, url.
 set -euo pipefail
-WS=${AVEN_TRIAGE_WORKSPACE:-work}
+WS=${AVEN_TRIAGE_WORKSPACE:-personal}
 
 # --all leaves out deferred tasks, so add --upcoming.
 {

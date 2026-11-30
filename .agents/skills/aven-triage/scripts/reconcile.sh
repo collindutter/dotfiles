@@ -10,7 +10,6 @@
 #   awaiting-review  your PR has no human review since its last commit; add the label
 #   act     an awaiting-review PR has a decision or a human review since its last commit
 set -euo pipefail
-WS=${AVEN_TRIAGE_WORKSPACE:-work}
 here=$(dirname "$0")
 me=$(gh api user -q .login)
 
@@ -18,7 +17,7 @@ has() { [[ ,$labels, == *,$1,* ]]; }
 
 # Human reviews (not you, not bots) submitted after the PR's latest commit.
 fresh_reviews='([.commits[].committedDate] | max) as $last
-  | [.reviews[] | select(.author.login != $me and .author.login != "griptapeops"
+  | [.reviews[] | select(.author.login != $me
       and (.author.login | endswith("[bot]") | not) and .submittedAt > $last)] | length'
 
 "$here/tracked.sh" | while IFS=$'\t' read -r ref status labels url; do
