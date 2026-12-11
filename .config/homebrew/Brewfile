@@ -103,7 +103,7 @@ cask "transmission"
 cask "utm"
 cask "appcleaner"
 cask "logi-options+"
-cask "mos"
+cask "mos", greedy: true
 cask "bitwarden"
 cask "1password-cli"
 cask "claude"
