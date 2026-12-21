@@ -91,3 +91,8 @@ cmp -s "$tmp/fish_plugins" "$manifest" || cp "$tmp/fish_plugins" "$manifest"
 if ! launchctl print "$domain/local.paper-edge" >/dev/null 2>&1; then
     launchctl bootstrap "$domain" "$HOME/Library/LaunchAgents/local.paper-edge.plist"
 fi
+
+# Caps Lock -> Control, reapplied at every login.
+if ! launchctl print "$domain/local.capslock-ctrl" >/dev/null 2>&1; then
+    launchctl bootstrap "$domain" "$HOME/Library/LaunchAgents/local.capslock-ctrl.plist"
+fi

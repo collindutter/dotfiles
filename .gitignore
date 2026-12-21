@@ -15,6 +15,7 @@
 !/Library/LaunchAgents/
 /Library/LaunchAgents/*
 !/Library/LaunchAgents/local.paper-edge.plist
+!/Library/LaunchAgents/local.capslock-ctrl.plist
 
 # Never track the git database, at any depth.
 .dotfiles
