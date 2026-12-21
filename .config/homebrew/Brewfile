@@ -1,7 +1,7 @@
 # https://matthiasportzel.com/brewfile/
 tap "koekeishiya/formulae", trusted: true
 tap "felixkratz/formulae", trusted: true
-tap "charmbracelet/tap", trusted: true
+# tap "charmbracelet/tap", trusted: true  # upstream tap currently broken (tone.rb)
 tap "hashicorp/tap", trusted: true
 tap "nikitabobko/tap", trusted: true
 tap "smithy-lang/tap", trusted: true
@@ -111,3 +111,6 @@ cask "handy"
 cask "libreoffice"
 cask "cap"
 cask "codex-app"
+cask "slack"
+cask "linear"
+cask "zoom"
