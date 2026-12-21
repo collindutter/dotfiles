@@ -52,16 +52,13 @@
     "baseDelayMs": 2000
   },
   "enabledModels": [
-    "claude-code/claude-opus-5-5",
-    "openai-codex/gpt-6.2-astra",
-    "openai-codex/gpt-6-astra",
-    "openai-codex/gpt-6-sol"
+    "claude-code/claude-opus-5-5"
   ],
   "defaultTools": [
     "+codemode"
   ],
   "extensionChangelogVersions": {
-    "{\"source\":\"git:github.com/nicobailon/pi-subagents@main\",\"scope\":\"user\"}": "0.90.0"
+    "{\"source\":\"git:github.com/nicobailon/pi-subagents@main\",\"scope\":\"user\"}": "0.91.0"
   },
   "showHardwareCursor": true,
   "tuiMode": "regular"

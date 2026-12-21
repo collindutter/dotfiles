@@ -1,0 +1,58 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "defaultProjectTrust": "always",
+  "defaultProvider": "claude-code",
+  "defaultModel": "claude-opus-5-5",
+  "defaultThinkingLevel": "medium",
+  "enableSkillCommands": true,
+  "packages": [
+    "npm:@juicesharp/rpiv-ask-user-question",
+    {
+      "source": "git:github.com/nicobailon/pi-subagents@main",
+      "prompts": [],
+      "skills": []
+    },
+    "https://github.com/earendil-works/pi-claude-code"
+  ],
+  "subagents": {
+    "agentOverrides": {
+      "gpt-pro": {
+        "disabled": true
+      }
+    },
+    "agentOverridesByProvider": {
+      "anthropic": {
+        "scout": {
+          "model": "anthropic/claude-haiku-5-5"
+        },
+        "delegate": {
+          "model": "anthropic/claude-haiku-5-5"
+        },
+        "worker": {
+          "model": "anthropic/claude-sonnet-5-5"
+        },
+        "reviewer": {
+          "model": "anthropic/claude-sonnet-5-5"
+        },
+        "researcher": {
+          "model": "anthropic/claude-sonnet-5-5"
+        },
+        "oracle": {
+          "model": "anthropic/claude-opus-5-5"
+        }
+      }
+    }
+  },
+  "externalEditor": "nvim",
+  "httpIdleTimeoutMs": 30000,
+  "retry": {
+    "enabled": true,
+    "maxRetries": 5,
+    "baseDelayMs": 2000
+  },
+  "defaultTools": [
+    "+codemode"
+  ],
+  "showHardwareCursor": true,
+  "tuiMode": "regular"
+}

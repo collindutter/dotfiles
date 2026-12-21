@@ -71,8 +71,8 @@
 !/.pi/agent/
 /.pi/agent/*
 !/.pi/agent/AGENTS.md
-!/.pi/agent/settings.json
-!/.pi/agent/mcp.json
+!/.pi/agent/settings.base.json
+!/.pi/agent/mcp.base.json
 !/.pi/agent/skills/
 !/.pi/agent/themes/
 !/.pi/agent/agents/

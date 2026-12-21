@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "exa": {
+      "url": "https://mcp.exa.ai/mcp",
+      "description": "Web search and page fetching",
+      "exposure": "direct"
+    }
+  }
+}
