@@ -63,10 +63,12 @@
       }
     ]
   },
+  "enabledPlugins": {},
   "alwaysThinkingEnabled": true,
   "effortLevel": "medium",
   "tui": "fullscreen",
   "skipDangerousModePermissionPrompt": true,
+  "theme": "auto",
   "editorMode": "vim",
   "agentPushNotifEnabled": true,
   "feedbackSurveyState": {
