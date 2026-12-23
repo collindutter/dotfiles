@@ -1,0 +1,83 @@
+# Rift configuration
+# See: https://rift.software/reference/configuration/
+# Workspace indices are zero-based, so workspace 1 is index 0.
+
+[settings]
+animate = false
+# Tile every macOS Space without pressing a key first.
+default_disable = false
+focus_follows_mouse = false
+mouse_follows_focus = false
+mouse_hides_on_focus = false
+auto_switch_workspace_on_activation = true
+hot_reload = true
+
+[settings.layout]
+mode = "traditional"
+
+[settings.layout.stack]
+# How much of each stacked window sticks out, in pixels.
+stack_offset = 30.0
+default_orientation = "horizontal"
+
+[settings.layout.gaps.outer]
+top = 8
+left = 8
+bottom = 8
+right = 8
+
+[settings.layout.gaps.inner]
+horizontal = 8
+vertical = 8
+
+[settings.ui.menu_bar]
+enabled = true
+display_style = "text"
+active_label = "name"
+
+[settings.ui.stack_line]
+enabled = false
+
+[virtual_workspaces]
+enabled = true
+# Number workspaces across all displays instead of giving each display its own set.
+mode = "global"
+default_workspace_count = 5
+workspace_names = ["1", "2", "3", "4", "5"]
+
+[keys]
+"Alt + Slash" = "toggle_orientation"
+# Switches between tiled and stacked.
+"Alt + Comma" = "toggle_stack"
+
+"Alt + H" = { move_focus = "left" }
+"Alt + J" = { move_focus = "down" }
+"Alt + K" = { move_focus = "up" }
+"Alt + L" = { move_focus = "right" }
+
+"Alt + Shift + H" = { move_node = "left" }
+"Alt + Shift + J" = { move_node = "down" }
+"Alt + Shift + K" = { move_node = "up" }
+"Alt + Shift + L" = { move_node = "right" }
+
+"Alt + 1" = { switch_to_workspace = 0 }
+"Alt + 2" = { switch_to_workspace = 1 }
+"Alt + 3" = { switch_to_workspace = 2 }
+"Alt + 4" = { switch_to_workspace = 3 }
+"Alt + 5" = { switch_to_workspace = 4 }
+
+"Alt + Shift + 1" = { move_window_to_workspace = { workspace = 0, follow = true } }
+"Alt + Shift + 2" = { move_window_to_workspace = { workspace = 1, follow = true } }
+"Alt + Shift + 3" = { move_window_to_workspace = { workspace = 2, follow = true } }
+"Alt + Shift + 4" = { move_window_to_workspace = { workspace = 3, follow = true } }
+"Alt + Shift + 5" = { move_window_to_workspace = { workspace = 4, follow = true } }
+
+"Alt + Tab" = "switch_to_last_workspace"
+"Alt + Shift + Tab" = { move_workspace_to_display = { selector = "right", wrap_around = true } }
+
+"Ctrl + Shift + M" = "toggle_fullscreen_within_gaps"
+
+"Alt + Shift + Semicolon" = { binding_mode = "service" }
+
+[binding_modes.service]
+"Escape" = ["reload_config", { binding_mode = "default" }]

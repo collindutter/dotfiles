@@ -3,7 +3,7 @@ tap "koekeishiya/formulae", trusted: true
 tap "felixkratz/formulae", trusted: true
 # tap "charmbracelet/tap", trusted: true  # upstream tap currently broken (tone.rb)
 tap "hashicorp/tap", trusted: true
-tap "nikitabobko/tap", trusted: true
+tap "acsandmann/tap", trusted: true
 tap "smithy-lang/tap", trusted: true
 tap "steipete/tap", trusted: true
 tap "antoniorodr/memo", trusted: true
@@ -55,6 +55,7 @@ brew "raine/workmux/workmux", trusted: true
 brew "raine/aven/aven", trusted: true
 brew "raine/claude-history/claude-history", trusted: true
 brew "raine/git-surgeon/git-surgeon", trusted: true
+brew "acsandmann/tap/rift", trusted: true
 brew "bfg"
 brew "cloc"
 brew "gnupg"
@@ -90,7 +91,6 @@ cask "1password"
 cask "firefox"
 cask "zen"
 cask "redis-insight"
-cask "aerospace"
 cask "discord"
 cask "keymapp"
 cask "docker-desktop"
