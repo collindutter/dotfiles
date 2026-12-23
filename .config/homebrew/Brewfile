@@ -13,6 +13,7 @@ tap "raine/workmux", trusted: true
 tap "raine/claude-history", trusted: true
 tap "raine/git-surgeon", trusted: true
 tap "raine/aven", trusted: true
+tap "anthropics/tap", trusted: true
 
 brew "bat"
 brew "eza"
@@ -59,7 +60,6 @@ brew "acsandmann/tap/rift", trusted: true
 brew "bfg"
 brew "cloc"
 brew "gnupg"
-brew "tailscale"
 brew "bash"
 brew "ttyd"
 brew "tree-sitter-cli"
@@ -79,6 +79,7 @@ brew "marp-cli"
 brew "hunk"
 brew "tuicr"
 brew "worktrunk"
+brew "render"
 
 cask "font-jetbrains-mono-nerd-font"
 cask "ghostty"
@@ -99,6 +100,7 @@ cask "gcloud-cli"
 cask "pycharm"
 cask "ollama-app"
 cask "claude-code@latest"
+cask "anthropics/tap/ant", trusted: true
 cask "transmission"
 cask "utm"
 cask "appcleaner"
@@ -114,3 +116,5 @@ cask "codex-app"
 cask "slack"
 cask "linear"
 cask "zoom"
+cask "granola"
+cask "tailscale-app"
