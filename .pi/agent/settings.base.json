@@ -2,11 +2,12 @@
   "$schema": "https://pi.dev/schemas/settings.schema.json",
   "defaultProjectTrust": "always",
   "defaultProvider": "claude-code",
-  "defaultModel": "claude-opus-5-5",
+  "defaultModel": "claude-opus-5-6",
   "defaultThinkingLevel": "medium",
   "enableSkillCommands": true,
   "packages": [
     "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:pi-web-access",
     {
       "source": "git:github.com/nicobailon/pi-subagents@main",
       "prompts": [],
@@ -38,13 +39,13 @@
           "model": "anthropic/claude-sonnet-5-5"
         },
         "oracle": {
-          "model": "anthropic/claude-opus-5-5"
+          "model": "anthropic/claude-opus-5-6"
         }
       }
     }
   },
   "externalEditor": "nvim",
-  "httpIdleTimeoutMs": 30000,
+  "httpIdleTimeoutMs": 300000,
   "retry": {
     "enabled": true,
     "maxRetries": 5,
