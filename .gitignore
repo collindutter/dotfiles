@@ -61,6 +61,7 @@
 /.config/fish/themes/catppuccin-*.theme
 /.config/fish/themes/static/
 /.config/fish/fish_variables
+/.config/fish/fisher_records
 /.config/ghostty/*.bak
 /.config/homebrew/trust.json
 /.config/homebrew/trust.json.lock
@@ -84,6 +85,7 @@
 !/.claude/CLAUDE.md
 !/.claude/settings.json
 !/.claude/skills/
+/.claude/skills/synced/
 
 # .agents: deny by default, allow specific user-authored skills (vercel skills cli)
 /.agents/*
