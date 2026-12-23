@@ -7,12 +7,8 @@ return {
   },
   opts = {
     mux = {
-      backend = function()
-        if vim.env.REX_SESSION and vim.env.REX_BLOCK then
-          return 'smart-splits-backend-rex'
-        end
-        return 'smart-splits-backend-tmux'
-      end,
+      -- Priority order. tmux comes first because tmux inside Rex inherits REX_BLOCK.
+      backend = { 'smart-splits-backend-tmux', 'smart-splits-backend-rex' },
     },
   },
   -- Must not lazy load: the backend tells the multiplexer which panes run Neovim.

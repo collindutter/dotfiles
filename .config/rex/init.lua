@@ -126,18 +126,23 @@ local function nvim_foreground(ctx)
 	return false
 end
 
-local function focus_direction(ctx, direction)
-	local foreground_is_nvim = nvim_foreground(ctx)
-	if foreground_is_nvim == nil or foreground_is_nvim then
-		return false
-	end
-	local ok, result, err = pcall(rex.session.focus_direction, { direction = direction })
-	return ok and err == nil and result ~= nil
-end
+-- A named action rather than a function binding: Rex sends function-bound keys
+-- to the session's server, so on a remote host they never reach this file.
+rex.action({
+	name = "pane_navigate",
+	title = "Focus Pane or Send Key to Neovim",
+	args = { direction = "string", key = "string" },
+	repeats = true,
+	run = function(ctx, args)
+		if nvim_foreground(ctx) == false then
+			rex.client.queue("pane.focus", { direction = args.direction })
+		else
+			rex.client.queue("pane.send_key", { key = args.key })
+		end
+	end,
+})
 
 for key, direction in pairs({ h = "left", j = "down", k = "up", l = "right" }) do
-	rex.bind("ctrl+" .. key, function(ctx)
-		return focus_direction(ctx, direction)
-	end)
+	rex.bind("ctrl+" .. key, "pane_navigate", { direction = direction, key = "ctrl+" .. key })
 	bind(key, "pane.focus", { direction = direction })
 end
